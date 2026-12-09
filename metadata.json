@@ -1,0 +1,8 @@
+{
+  "name": "Yash Cloth House",
+  "description": "Premium Indian fashion store for Men, Women, Kids, pure Cotton Fabric, Accessories, and Home Textiles in Kashipur, Uttarakhand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
